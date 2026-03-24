@@ -1,0 +1,13 @@
+{
+  "domain": "finance",
+  "facts": {
+    "income": {
+      "net_pay": {
+        "amount": 2000,
+        "period": "monthly",
+        "source": "job"
+      }
+    }
+  },
+  "last_updated": "2026-02-22T04:40:53.800658+00:00"
+}

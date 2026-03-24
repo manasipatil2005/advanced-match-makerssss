@@ -1,0 +1,26 @@
+{
+  "domain": "finance",
+  "facts": {
+    "benefits": {
+      "retirement_plan": {
+        "employer_match": "5%",
+        "type": "401(k)"
+      }
+    },
+    "expenses": [
+      {
+        "amount": 700,
+        "period": "month",
+        "type": "rent"
+      }
+    ],
+    "income": [
+      {
+        "amount": 850,
+        "period": "month",
+        "source": "job at a restaurant"
+      }
+    ]
+  },
+  "last_updated": "2026-02-20T05:44:14.569750+00:00"
+}

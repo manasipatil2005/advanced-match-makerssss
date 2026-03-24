@@ -1,0 +1,52 @@
+{
+  "domain": "finance",
+  "facts": {
+    "assets": {
+      "savings_account": 15000
+    },
+    "employment": {
+      "months_at_current_job": 18,
+      "position": "Software Engineer"
+    },
+    "expenses": {
+      "rent": {
+        "amount_usd": 1200,
+        "frequency": "monthly"
+      },
+      "student_loan_repayment": {
+        "amount_usd": 350,
+        "frequency": "monthly"
+      },
+      "utilities": {
+        "amount_usd": 150,
+        "frequency": "monthly"
+      }
+    },
+    "income": {
+      "primary": {
+        "amount_usd": 7500,
+        "frequency": "monthly",
+        "source": "software engineer salary"
+      }
+    },
+    "income_sources": [
+      {
+        "amount": 5000,
+        "currency": "USD",
+        "frequency": "monthly",
+        "type": "employment"
+      },
+      {
+        "amount": 100,
+        "currency": "USD",
+        "frequency": "monthly",
+        "type": "interest_income"
+      }
+    ],
+    "liabilities": [
+      "car_loan",
+      "mortgage"
+    ]
+  },
+  "last_updated": "2026-02-22T04:38:46.007697+00:00"
+}
